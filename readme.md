@@ -1,80 +1,40 @@
 <div align="center">
-  <h1>🐧 Mario Álvarez Fernández</h1>
-  <h3>🛡️ Ciberseguridad · 💻 Informático · 🎓 Docente</h3>
 
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=Maalfer&label=Visitas&color=f0db4f&style=flat-square" alt="Visitas al perfil"/>
-    <img src="https://img.shields.io/github/followers/Maalfer?label=Seguidores&style=flat-square&color=f0db4f" alt="Seguidores"/>
-    <img src="https://img.shields.io/github/stars/Maalfer?label=Estrellas&style=flat-square&color=f0db4f" alt="Estrellas"/>
-  </p>
+# 🐧 Mario Álvarez Fernández
+
+**Ciberseguridad** · Informática · Docencia
+
+<img src="https://komarev.com/ghpvc/?username=Maalfer&label=Visitas&color=2da44e&style=flat-square" alt="Visitas al perfil"/>
+
 </div>
-
-<hr style="border:0;height:1px;background:linear-gradient(90deg,#0e1b2e00,#f0db4f,#0e1b2e00);margin:16px 0;"/>
 
 ### 🧠 Sobre mí
 
-Informático especializado en ciberseguridad, con experiencia en Linux, Python, redes, hacking ético y administración de sistemas. Actualmente compagino mi trabajo como profesor de Formación Profesional con proyectos freelance desarrollando aplicaciones web con un enfoque en ciberseguridad. <br><br> 
-Mi pasión se centra en la ciberseguridad tanto ofensiva como defensiva, protegiendo y fortaleciendo infraestructuras digitales, especialmente en entornos Linux. Esta doble faceta me permite mantenerme actualizado en las últimas tecnologías y amenazas. <br><br> 
-Como freelance, combino la docencia en informática y ciberseguridad con la gestión y securización de servidores para diversos clientes. Además, comparto contenido técnico y educativo en mi canal de YouTube: <br><br> 
-📺 [**El Pingüino de Mario**](https://www.youtube.com/@elpinguinodemario)
+Informático especializado en **ciberseguridad ofensiva y defensiva**, con foco en entornos **Linux**.
+Profesor de **Formación Profesional** y freelance: desarrollo aplicaciones web y securizo servidores para distintos clientes.
 
-<hr style="border:0;height:1px;background:linear-gradient(90deg,#0e1b2e00,#f0db4f,#0e1b2e00);margin:16px 0;"/>
+📺 Comparto contenido técnico y educativo en [**El Pingüino de Mario**](https://www.youtube.com/@elpinguinodemario)
 
-### 🛠️ Tecnologías y herramientas
+### 🛠️ Tecnologías
 
 <div align="center">
 
-  <!-- 🧩 Tecnologías principales -->
-  <h4>⚙️ Tecnologías principales</h4>
-  <img src="https://skillicons.dev/icons?i=python,java,js,docker,linux,bash,wordpress,github,git,vscode,mysql,mongodb,kali" alt="Tecnologías principales" />
-  <br/><br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,js,bash,linux,kali,docker,git,mysql&theme=dark">
+  <img src="https://skillicons.dev/icons?i=python,java,js,bash,linux,kali,docker,git,mysql&theme=light" alt="Tecnologías principales"/>
+</picture>
 
-  <!-- 🧱 Frameworks, librerías y herramientas secundarias -->
-  <h4>🧰 Frameworks y herramientas</h4>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tkinter-3b82f6?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-07405e?style=flat-square&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jinja2-b41717?style=flat-square&logo=jinja&logoColor=white" />
 </div>
 
-<hr style="border:0;height:1px;background:linear-gradient(90deg,#0e1b2e00,#f0db4f,#0e1b2e00);margin:16px 0;"/>
+**También trabajo con:** FastAPI · Flask · Django · Laravel · WordPress · Jinja2 · MongoDB · SQLite · HTML5 · CSS3 · Bootstrap · Tailwind
 
-### 📈 Evolución de commits
+### 🌐 Contacto
 
 <div align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Maalfer&theme=tokyo-night&hide_border=true&area=true&custom_title=Evoluci%C3%B3n%20de%20commits"
-    alt="Gráfico de actividad de commits"
-  />
+
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@elpinguinodemario)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maalfer1/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/elpinguinodemario/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Maalfer)
+
 </div>
-
-
-### 🌐 Contacto y redes
-
-<div align="center">
-  <a href="https://github.com/Maalfer" title="GitHub">
-    <img src="https://img.icons8.com/ios-glyphs/48/ffffff/github.png" width="36" height="36" alt="GitHub"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/maalfer1/" title="LinkedIn">
-    <img src="https://img.icons8.com/ios-filled/48/ffffff/linkedin.png" width="36" height="36" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/elpinguinodemario/" title="Instagram">
-    <img src="https://img.icons8.com/ios-filled/48/ffffff/instagram-new.png" width="36" height="36" alt="Instagram"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.youtube.com/@elpinguinodemario" title="YouTube">
-    <img src="https://img.icons8.com/ios-filled/48/ffffff/youtube-play.png" width="36" height="36" alt="YouTube"/>
-  </a>
-</div>
-
-<br/>
-
