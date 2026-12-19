@@ -26,8 +26,6 @@ Profesor de **Formación Profesional** y freelance: desarrollo aplicaciones web 
 
 </div>
 
-**También trabajo con:** FastAPI · Flask · Django · Laravel · WordPress · Jinja2 · MongoDB · SQLite · HTML5 · CSS3 · Bootstrap · Tailwind
-
 ### 🌐 Contacto
 
 <div align="center">
