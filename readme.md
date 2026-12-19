@@ -20,8 +20,8 @@ Profesor de **Formación Profesional** y freelance: desarrollo aplicaciones web 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,js,bash,linux,kali,docker,git,mysql&theme=dark">
-  <img src="https://skillicons.dev/icons?i=python,java,js,bash,linux,kali,docker,git,mysql&theme=light" alt="Tecnologías principales"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,bash,linux,kali,docker,git,mysql,nginx,cloudflare&theme=dark">
+  <img src="https://skillicons.dev/icons?i=python,bash,linux,kali,docker,git,mysql,nginx,cloudflare&theme=light" alt="Tecnologías principales"/>
 </picture>
 
 </div>
