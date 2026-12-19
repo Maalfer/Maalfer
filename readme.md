@@ -4,7 +4,7 @@
 
 **Ciberseguridad** · Informática · Docencia
 
-<img src="https://komarev.com/ghpvc/?username=Maalfer&label=Visitas&color=2da44e&style=flat-square" alt="Visitas al perfil"/>
+<img src="https://img.shields.io/github/stars/Maalfer?label=Estrellas%20en%20total&style=flat-square&color=2da44e" alt="Estrellas en total"/>
 
 </div>
 
